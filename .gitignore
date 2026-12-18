@@ -65,3 +65,7 @@ Thumbs.db
 *.swp
 *.swo
 *~
+
+# Frontend source modules
+!frontend/lib/
+!frontend/lib/**
